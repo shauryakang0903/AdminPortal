@@ -1,0 +1,60 @@
+:root {
+
+  /* ===========================
+     Brand Colors
+  =========================== */
+
+  --primary: #0F4C81;
+  --primary-dark: #0A3B66;
+  --secondary: #14B8A6;
+  --accent: #F59E0B;
+
+  /* ===========================
+     Backgrounds
+  =========================== */
+
+  --background: #F5F7FB;
+  --surface: #FFFFFF;
+  --sidebar: #0D1B2A;
+  --topbar: #FFFFFF;
+
+  /* ===========================
+     Text
+  =========================== */
+
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+  --text-light: #FFFFFF;
+
+  /* ===========================
+     Status
+  =========================== */
+
+  --success: #22C55E;
+  --warning: #FACC15;
+  --danger: #EF4444;
+  --info: #3B82F6;
+
+  /* ===========================
+     Borders
+  =========================== */
+
+  --border: #E2E8F0;
+
+  /* ===========================
+     Shadows
+  =========================== */
+
+  --shadow-sm: 0 2px 6px rgba(0,0,0,.05);
+  --shadow-md: 0 8px 20px rgba(0,0,0,.08);
+  --shadow-lg: 0 18px 40px rgba(0,0,0,.12);
+
+  /* ===========================
+     Radius
+  =========================== */
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+}

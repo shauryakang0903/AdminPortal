@@ -1,0 +1,266 @@
+.dashboard{
+    display:flex;
+    height:100vh;
+    background:#f4f7fb;
+    overflow:hidden;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+    width:280px;
+    background:#123A63;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    padding:25px 18px;
+    box-shadow:4px 0 20px rgba(0,0,0,.08);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.logo-box{
+    width:58px;
+    height:58px;
+    background:white;
+    color:#123A63;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:800;
+    font-size:18px;
+}
+
+.logo h2{
+    color:white;
+    margin:0;
+    font-size:20px;
+}
+
+.logo p{
+    color:#d7e7f7;
+    margin-top:5px;
+    font-size:13px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.menu-item{
+    width:100%;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 18px;
+    border:none;
+    background:transparent;
+    color:white;
+    border-radius:10px;
+    font-size:15px;
+    transition:.25s;
+    cursor:pointer;
+}
+
+.menu-item:hover{
+    background:rgba(255,255,255,.12);
+}
+
+.active{
+    background:white;
+    color:#123A63;
+    font-weight:600;
+}
+
+.logout{
+    margin-top:auto;
+    background:#e63946;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* ================= MAIN ================= */
+
+.main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+.topbar{
+    height:75px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 35px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.topbar h2{
+    margin:0;
+    color:#123A63;
+}
+
+.topbar p{
+    margin-top:4px;
+    color:#64748b;
+    font-size:14px;
+}
+
+.content{
+    flex:1;
+    overflow:auto;
+    padding:35px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+    background:white;
+    border-radius:14px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+}
+
+/* ================= FORM ================= */
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    border:1px solid #d8dee8;
+    border-radius:8px;
+    font-size:15px;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#123A63;
+}
+
+/* ================= BUTTON ================= */
+
+.primary-btn{
+    background:#123A63;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.25s;
+}
+
+.primary-btn:hover{
+    background:#0c2b49;
+}
+/* ================= PAGE ================= */
+
+.page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.page-header h1{
+    margin:0;
+    color:#123A63;
+}
+
+.page-header p{
+    margin-top:5px;
+    color:#6b7280;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group label{
+    margin-bottom:8px;
+    font-size:14px;
+    font-weight:600;
+    color:#374151;
+}
+
+.section-title{
+    margin-bottom:20px;
+    color:#123A63;
+}
+
+.table-placeholder{
+    margin-top:35px;
+    border:1px dashed #cbd5e1;
+    border-radius:12px;
+    padding:40px;
+    text-align:center;
+    color:#64748b;
+    background:#fafafa;
+}
+/* ================= TABLE ================= */
+
+.data-table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+}
+
+.data-table th{
+
+background:#123A63;
+
+color:white;
+
+padding:14px;
+
+text-align:left;
+
+font-size:14px;
+
+}
+
+.data-table td{
+
+padding:15px;
+
+border-bottom:1px solid #e5e7eb;
+
+font-size:14px;
+
+}
+
+.empty-row{
+
+text-align:center;
+
+padding:40px !important;
+
+color:#64748b;
+
+}
